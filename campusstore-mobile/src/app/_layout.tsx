@@ -1,28 +1,15 @@
-import { NativeTabs } from 'expo-router/native-tabs';
+import { Stack } from 'expo-router';
 
 import { Colors } from '@/constants/colors';
 
 export default function RootLayout() {
   return (
-    <NativeTabs
-      backgroundColor={Colors.card}
-      indicatorColor={Colors.primaryLight}
-      labelStyle={{ selected: { color: Colors.primary } }}>
-      <NativeTabs.Trigger name="index">
-        <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/home.png')}
-          renderingMode="template"
-        />
-      </NativeTabs.Trigger>
-
-      <NativeTabs.Trigger name="explore">
-        <NativeTabs.Trigger.Label>Explore</NativeTabs.Trigger.Label>
-        <NativeTabs.Trigger.Icon
-          src={require('@/assets/images/tabIcons/explore.png')}
-          renderingMode="template"
-        />
-      </NativeTabs.Trigger>
-    </NativeTabs>
+    <Stack
+      screenOptions={{
+        headerStyle: { backgroundColor: Colors.primary },
+        headerTintColor: '#FFFFFF',
+      }}>
+      <Stack.Screen name="(tabs)" options={{ headerShown: false, title: 'Home' }} />
+    </Stack>
   );
 }

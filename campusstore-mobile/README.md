@@ -15,3 +15,4 @@ Press `a` for an Android emulator, or scan the QR code with Expo Go.
 
 - **Assignment 1:** static home screen with header, search box and category section.
 - **Assignment 2:** controlled search with a clear button and preview, and a category grid built from local data.
+- **Assignment 3:** root Stack with Home and Explore tabs, and one dynamic `category/[id]` screen with a not-found state.
