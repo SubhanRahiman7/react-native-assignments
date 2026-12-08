@@ -7,6 +7,7 @@ export default function TabsLayout() {
     <NativeTabs
       backgroundColor={Colors.card}
       indicatorColor={Colors.primaryLight}
+      iconColor={{ default: Colors.textMuted, selected: Colors.primary }}
       labelStyle={{ selected: { color: Colors.primary } }}>
       <NativeTabs.Trigger name="index">
         <NativeTabs.Trigger.Label>Home</NativeTabs.Trigger.Label>
