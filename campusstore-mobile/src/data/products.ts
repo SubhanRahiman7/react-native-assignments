@@ -77,10 +77,10 @@ export const products: Product[] = [
   {
     id: '302',
     categoryId: '3',
-    name: 'Scientific Calculator',
-    price: 650,
-    quantity: '1 unit',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f9ee/512.png',
+    name: 'Extension Board',
+    price: 350,
+    quantity: '4 sockets',
+    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f50c/512.png',
   },
   {
     id: '303',

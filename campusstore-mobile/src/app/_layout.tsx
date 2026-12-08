@@ -9,7 +9,10 @@ export default function RootLayout() {
         headerStyle: { backgroundColor: Colors.primary },
         headerTintColor: '#FFFFFF',
       }}>
-      <Stack.Screen name="(tabs)" options={{ headerShown: false, title: 'Home' }} />
+      <Stack.Screen
+        name="(tabs)"
+        options={{ headerShown: false, title: 'Home', statusBarStyle: 'dark' }}
+      />
     </Stack>
   );
 }

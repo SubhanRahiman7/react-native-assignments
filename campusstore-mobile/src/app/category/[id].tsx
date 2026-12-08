@@ -1,5 +1,5 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
-import { Alert, ScrollView, StyleSheet, Text, View } from 'react-native';
+import { Alert, FlatList, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import ProductCard from '@/components/ProductCard';
@@ -18,14 +18,33 @@ export default function CategoryScreen() {
 
   return (
     <SafeAreaView style={styles.safeArea} edges={['bottom', 'left', 'right']}>
-      <Stack.Screen options={{ title: category?.name ?? 'Category' }} />
+      <Stack.Screen options={{ title: category?.name ?? 'Category', statusBarStyle: 'light' }} />
 
       {category ? (
-        <ScrollView contentContainerStyle={styles.grid}>
-          {categoryProducts.map((product) => (
-            <ProductCard key={product.id} product={product} onAdd={handleAdd} />
-          ))}
-        </ScrollView>
+        <FlatList
+          data={categoryProducts}
+          renderItem={({ item }) => <ProductCard product={item} onAdd={handleAdd} />}
+          keyExtractor={(item) => item.id}
+          numColumns={2}
+          columnWrapperStyle={styles.row}
+          contentContainerStyle={styles.list}
+          ListHeaderComponent={
+            <View style={styles.header}>
+              <Text style={styles.title}>{category.name}</Text>
+              <Text style={styles.message}>
+                {categoryProducts.length} {categoryProducts.length === 1 ? 'item' : 'items'}
+              </Text>
+            </View>
+          }
+          ListEmptyComponent={
+            <View style={styles.empty}>
+              <Text style={styles.title}>No products yet</Text>
+              <Text style={styles.message}>
+                {category.name} is being restocked. Check back soon.
+              </Text>
+            </View>
+          }
+        />
       ) : (
         <View style={styles.center}>
           <Text style={styles.title}>Category not found</Text>
@@ -41,12 +60,21 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: Colors.background,
   },
-  grid: {
-    flexDirection: 'row',
-    flexWrap: 'wrap',
-    justifyContent: 'space-between',
-    rowGap: 14,
+  list: {
     padding: 16,
+    gap: 14,
+  },
+  row: {
+    justifyContent: 'space-between',
+  },
+  header: {
+    alignItems: 'flex-start',
+    gap: 2,
+  },
+  empty: {
+    alignItems: 'center',
+    paddingVertical: 48,
+    gap: 8,
   },
   center: {
     flex: 1,
