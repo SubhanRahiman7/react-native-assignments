@@ -1,4 +1,5 @@
 import { Stack, useLocalSearchParams } from 'expo-router';
+import { StatusBar } from 'expo-status-bar';
 import { Alert, FlatList, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -18,7 +19,8 @@ export default function CategoryScreen() {
 
   return (
     <SafeAreaView style={styles.safeArea} edges={['bottom', 'left', 'right']}>
-      <Stack.Screen options={{ title: category?.name ?? 'Category', statusBarStyle: 'light' }} />
+      <Stack.Screen options={{ title: category?.name ?? 'Category' }} />
+      <StatusBar style="light" />
 
       {category ? (
         <FlatList

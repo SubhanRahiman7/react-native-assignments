@@ -1,3 +1,4 @@
+import { StatusBar } from 'expo-status-bar';
 import { ScrollView, StyleSheet, Text } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
@@ -6,6 +7,7 @@ import { Colors } from '@/constants/colors';
 export default function ExploreScreen() {
   return (
     <SafeAreaView style={styles.safeArea} edges={['top', 'left', 'right']}>
+      <StatusBar style="dark" />
       <ScrollView contentContainerStyle={styles.content}>
         <Text style={styles.title}>Explore Campus</Text>
         <Text style={styles.body}>
