@@ -46,9 +46,12 @@ src/
     ProductCard.tsx
   constants/
     colors.ts
+    photos.ts            Base URL for the photos
   data/
     categories.ts
     products.ts
+assets/
+  photos/                Product and category photos
 ```
 
 ## TypeScript models
@@ -113,4 +116,25 @@ Each milestone is a git tag.
 | `assignment-4` | Typed product data, filtering by category, reusable `ProductCard` |
 | `assignment-5` | Two-column `FlatList`, list header, empty state and this README |
 
-Images are from [Noto Emoji](https://github.com/googlefonts/noto-emoji) by Google.
+## Photo credits
+
+Product and category photos are from [Wikimedia Commons](https://commons.wikimedia.org) and are stored in `assets/photos`. Each file page names the author and the licence terms. Category photos reuse the notebook, cookie, lamp, bottle and basket photos below.
+
+| Item | Photo | Licence |
+| --- | --- | --- |
+| Ruled Long Notebook | [Moleskine ruled notebook, inside view.jpg](https://commons.wikimedia.org/wiki/File:Moleskine_ruled_notebook,_inside_view.jpg) | CC BY-SA 2.0 |
+| Blue Ballpoint Pen | [Blue Ballpoint Pen.jpg](https://commons.wikimedia.org/wiki/File:Blue_Ballpoint_Pen.jpg) | CC BY 3.0 |
+| Sticky Notes for Last-Minute Revision | [Post-it.jpg](https://commons.wikimedia.org/wiki/File:Post-it.jpg) | CC BY-SA 3.0 |
+| Masala Instant Noodles | [Nanjiecun Beijing Instant Noodles (20200328101953).jpg](https://commons.wikimedia.org/wiki/File:Nanjiecun_Beijing_Instant_Noodles_(20200328101953).jpg) | CC BY-SA 4.0 |
+| Choco Chip Cookies | [Choc-Chip-Cookie.jpg](https://commons.wikimedia.org/wiki/File:Choc-Chip-Cookie.jpg) | Public domain |
+| Roasted Peanuts | [Roasted Peanuts with shell.jpg](https://commons.wikimedia.org/wiki/File:Roasted_Peanuts_with_shell.jpg) | CC BY-SA 4.0 |
+| Dark Chocolate Bar | [Green and Black's dark chocolate bar 2.jpg](https://commons.wikimedia.org/wiki/File:Green_and_Black%27s_dark_chocolate_bar_2.jpg) | CC0 |
+| LED Study Lamp | [Battery powered LED desk lamp-7420.jpg](https://commons.wikimedia.org/wiki/File:Battery_powered_LED_desk_lamp-7420.jpg) | CC BY-SA 4.0 |
+| Extension Board | [(20241007) APC power strip.jpg](https://commons.wikimedia.org/wiki/File:(20241007)_APC_power_strip.jpg) | CC BY-SA 4.0 |
+| Wired Earphones | [Earphones BW 2011-12-10 15-49-08.JPG](https://commons.wikimedia.org/wiki/File:Earphones_BW_2011-12-10_15-49-08.JPG) | CC BY-SA 3.0 |
+| Steel Water Bottle | [Metal Water Bottles.jpeg](https://commons.wikimedia.org/wiki/File:Metal_Water_Bottles.jpeg) | CC0 |
+| Ceramic Coffee Mug | [Merchandising Coffee mug from band Dead Can Dance with 'DCD' logo.jpeg](https://commons.wikimedia.org/wiki/File:Merchandising_Coffee_mug_from_band_Dead_Can_Dance_with_%27DCD%27_logo.jpeg) | CC BY-SA 4.0 |
+| Foldable Laundry Basket | [Clothes in green laundry basket.jpg](https://commons.wikimedia.org/wiki/File:Clothes_in_green_laundry_basket.jpg) | CC BY-SA 4.0 |
+| Bathing Soap | [Soap in blue dish.JPG](https://commons.wikimedia.org/wiki/File:Soap_in_blue_dish.JPG) | Public domain |
+| Alarm Clock | [Classic alarm clock 20180513.jpg](https://commons.wikimedia.org/wiki/File:Classic_alarm_clock_20180513.jpg) | CC BY-SA 4.0 |
+| Lab Supplies (category) | [Glaskolben.jpg](https://commons.wikimedia.org/wiki/File:Glaskolben.jpg) | CC BY-SA 3.0 |

@@ -11,7 +11,7 @@ type ProductCardProps = {
 export default function ProductCard({ product, onAdd }: ProductCardProps) {
   return (
     <View style={styles.card}>
-      <Image source={{ uri: product.image }} style={styles.image} />
+      <Image source={{ uri: product.image }} style={styles.image} resizeMode="contain" />
       <Text style={styles.name} numberOfLines={2}>
         {product.name}
       </Text>
@@ -41,9 +41,10 @@ const styles = StyleSheet.create({
     gap: 6,
   },
   image: {
-    width: 80,
-    height: 80,
-    alignSelf: 'center',
+    width: '100%',
+    height: 100,
+    borderRadius: 8,
+    backgroundColor: Colors.background,
   },
   name: {
     color: Colors.text,

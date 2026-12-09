@@ -1,3 +1,5 @@
+import { PHOTO_BASE_URL } from '@/constants/photos';
+
 export type Product = {
   id: string;
   categoryId: string;
@@ -7,7 +9,7 @@ export type Product = {
   image: string;
 };
 
-// Images: Noto Emoji by Google.
+// Photos from Wikimedia Commons. Credits are listed in the README.
 // Lab Supplies (categoryId '6') has no products yet, so it shows the empty state.
 export const products: Product[] = [
   {
@@ -16,15 +18,15 @@ export const products: Product[] = [
     name: 'Ruled Long Notebook',
     price: 60,
     quantity: '172 pages',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f4d3/512.png',
+    image: PHOTO_BASE_URL + 'notebook.jpg',
   },
   {
     id: '102',
     categoryId: '1',
-    name: 'Smooth Gel Pens',
-    price: 50,
-    quantity: 'Pack of 5',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f58a_fe0f/512.png',
+    name: 'Blue Ballpoint Pen',
+    price: 20,
+    quantity: '1 pen',
+    image: PHOTO_BASE_URL + 'pen.jpg',
   },
   {
     id: '103',
@@ -32,7 +34,7 @@ export const products: Product[] = [
     name: 'Sticky Notes for Last-Minute Revision',
     price: 45,
     quantity: '100 sheets',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f4cc/512.png',
+    image: PHOTO_BASE_URL + 'sticky-notes.jpg',
   },
   {
     id: '201',
@@ -40,7 +42,7 @@ export const products: Product[] = [
     name: 'Masala Instant Noodles',
     price: 56,
     quantity: 'Pack of 4',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f35c/512.png',
+    image: PHOTO_BASE_URL + 'noodles.jpg',
   },
   {
     id: '202',
@@ -48,7 +50,7 @@ export const products: Product[] = [
     name: 'Choco Chip Cookies',
     price: 40,
     quantity: '150 g',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f36a/512.png',
+    image: PHOTO_BASE_URL + 'cookies.jpg',
   },
   {
     id: '203',
@@ -56,7 +58,7 @@ export const products: Product[] = [
     name: 'Roasted Peanuts',
     price: 30,
     quantity: '100 g',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f95c/512.png',
+    image: PHOTO_BASE_URL + 'peanuts.jpg',
   },
   {
     id: '204',
@@ -64,7 +66,7 @@ export const products: Product[] = [
     name: 'Dark Chocolate Bar',
     price: 80,
     quantity: '55 g',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f36b/512.png',
+    image: PHOTO_BASE_URL + 'chocolate.jpg',
   },
   {
     id: '301',
@@ -72,15 +74,15 @@ export const products: Product[] = [
     name: 'LED Study Lamp',
     price: 499,
     quantity: '1 unit',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f4a1/512.png',
+    image: PHOTO_BASE_URL + 'lamp.jpg',
   },
   {
     id: '302',
     categoryId: '3',
     name: 'Extension Board',
     price: 350,
-    quantity: '4 sockets',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f50c/512.png',
+    quantity: '1 unit',
+    image: PHOTO_BASE_URL + 'extension-board.jpg',
   },
   {
     id: '303',
@@ -88,15 +90,15 @@ export const products: Product[] = [
     name: 'Wired Earphones',
     price: 299,
     quantity: '1 pair',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a7/512.png',
+    image: PHOTO_BASE_URL + 'earphones.jpg',
   },
   {
     id: '401',
     categoryId: '4',
-    name: 'Leak-Proof Sipper Bottle',
+    name: 'Steel Water Bottle',
     price: 249,
     quantity: '750 ml',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f964/512.png',
+    image: PHOTO_BASE_URL + 'water-bottle.jpg',
   },
   {
     id: '402',
@@ -104,7 +106,7 @@ export const products: Product[] = [
     name: 'Ceramic Coffee Mug',
     price: 149,
     quantity: '350 ml',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/2615/512.png',
+    image: PHOTO_BASE_URL + 'mug.jpg',
   },
   {
     id: '501',
@@ -112,15 +114,15 @@ export const products: Product[] = [
     name: 'Foldable Laundry Basket',
     price: 199,
     quantity: '1 unit',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f9fa/512.png',
+    image: PHOTO_BASE_URL + 'laundry-basket.jpg',
   },
   {
     id: '502',
     categoryId: '5',
-    name: 'Bathing Soap Combo',
-    price: 120,
-    quantity: 'Pack of 3',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/1f9fc/512.png',
+    name: 'Bathing Soap',
+    price: 40,
+    quantity: '100 g',
+    image: PHOTO_BASE_URL + 'soap.jpg',
   },
   {
     id: '503',
@@ -128,6 +130,6 @@ export const products: Product[] = [
     name: 'Alarm Clock',
     price: 220,
     quantity: '1 unit',
-    image: 'https://fonts.gstatic.com/s/e/notoemoji/latest/23f0/512.png',
+    image: PHOTO_BASE_URL + 'alarm-clock.jpg',
   },
 ];

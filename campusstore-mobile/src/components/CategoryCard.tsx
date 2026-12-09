@@ -15,7 +15,7 @@ export default function CategoryCard({ category, onPress }: CategoryCardProps) {
       onPress={() => onPress(category)}
       accessibilityRole="button"
       accessibilityLabel={`Open ${category.name}`}>
-      <Image source={{ uri: category.image }} style={styles.image} />
+      <Image source={{ uri: category.image }} style={styles.image} resizeMode="cover" />
       <Text style={styles.name}>{category.name}</Text>
     </Pressable>
   );
@@ -36,8 +36,10 @@ const styles = StyleSheet.create({
     opacity: 0.7,
   },
   image: {
-    width: 72,
-    height: 72,
+    width: '100%',
+    height: 90,
+    borderRadius: 8,
+    backgroundColor: Colors.background,
   },
   name: {
     color: Colors.text,
